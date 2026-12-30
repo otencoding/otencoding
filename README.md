@@ -1,10 +1,10 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a365d,100:2b6cb0&height=210&section=header&text=Alair%20Eloi&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Angular&descAlignY=62&descSize=18&descColor=38bdf8" alt="Banner Alair Eloi" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a365d,100:2b6cb0&height=210&section=header&text=Alair%20Eloi&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=62&descSize=18&descColor=38bdf8" alt="Banner Alair Eloi" />
 </div>
 
 <div align="center">
   <a href="https://github.com/otencoding">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&height=44&lines=%3E+Ol%C3%A1%2C+eu+sou+o+Alair+%F0%9F%91%8B;%3E+Desenvolvedor+Full-Stack+em+forma%C3%A7%C3%A3o;%3E+Java+%7C+Spring+Boot+%7C+Angular;%3E+ADS+%40+UDF+%E2%80%A2+Bras%C3%ADlia%2C+DF" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&height=44&lines=%3E+Hello+i+am+Alair+%F0%9F%91%8B;%3E+Full-Stack+Developer+in+training;%3E+Java+%7C+Spring+Boot+%7C+Angular;%3E+ADS+%40+UDF+%E2%80%A2+Bras%C3%ADlia%2C+DF" alt="Typing SVG" />
   </a>
 </div>
 
@@ -23,23 +23,23 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 About me:
 
 ```typescript
-const alair = {
-  nome: "Alair Eloi de Araujo Neto",
-  formacao: "Análise e Desenvolvimento de Sistemas — UDF",
-  local: "Brasília, DF 🇧🇷",
-  foco: ["Desenvolvimento Full-Stack", "Back-end", "Banco de Dados"],
-  aprendendoAgora: ["Java", "Spring Boot", "Angular"],
-  objetivo: "Estágio em TI para aplicar o que aprendo e evoluir na prática",
-  filosofia: "Código limpo, boas práticas e evolução constante",
-};
+public class Alair {
+  static void main(){
+      name = "Alair Eloi de Araujo Neto";
+      degreeInProgress = "Análise e Desenvolvimento de Sistemas — UDF";
+      local = "Brasília";
+      focus = "Full-Stack Development";
+      learning[] = {"Java", "Spring Boot", "Angular"};
+      objective = "IT internship to apply what i’ve learned and grow through hands-on experience";
+    }
 ```
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack:
 
 <div align="center">
 
@@ -47,13 +47,11 @@ const alair = {
 
 ---
 
-## 🤝 Vamos conversar?
+## 🤝 Lets chat?
 
-<div align="center">
+---
 
-Estou aberto a oportunidades de estágio e a trocar ideias sobre tecnologia.
-
-[![Fale comigo no LinkedIn](https://img.shields.io/badge/Fale_comigo_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alair-eloi-31abb9432/)
+[![Talk with me on LinkedIn](https://img.shields.io/badge/Fale_comigo_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alair-eloi-31abb9432/)
 
 </div>
 
