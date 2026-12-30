@@ -43,7 +43,7 @@ public class Alair {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=spring,java,c,python,angular,,js,postgres,vscode,idea,git&theme=dark" alt="Linguagens" />
+<img src="https://skillicons.dev/icons?i=java,spring,c,python,,angular,js,,postgres,vscode,idea,git&theme=dark" alt="Linguagens" />
 
 ---
 ## 🤝 Lets chat?
