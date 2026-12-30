@@ -10,8 +10,8 @@
 
 <div align="center">
 
-![Status](https://img.shields.io/badge/STATUS-DISPON%C3%8DVEL_PARA_EST%C3%81GIO-10b981?style=for-the-badge&labelColor=0d1117)
-![Foco](https://img.shields.io/badge/FOCO-FULL--STACK-2563eb?style=for-the-badge&labelColor=0d1117)
+![Status](https://img.shields.io/badge/STATUS-OPEN%20TO%20INTERNSHIP%20OPPORTUNITIES-10b981?style=for-the-badge&labelColor=0d1117)
+![Foco](https://img.shields.io/badge/FOCUS-FULL--STACK-2563eb?style=for-the-badge&labelColor=0d1117)
 ![UDF](https://img.shields.io/badge/UDF-ADS-38bdf8?style=for-the-badge&labelColor=0d1117)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alair-eloi-31abb9432/)
@@ -46,12 +46,11 @@ public class Alair {
 <img src="https://skillicons.dev/icons?i=spring,java,c,python,angular,html,css,js,postgres,vscode,idea,git&theme=dark" alt="Linguagens" />
 
 ---
-
 ## 🤝 Lets chat?
 
----
 
-[![Talk with me on LinkedIn](https://img.shields.io/badge/Fale_comigo_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alair-eloi-31abb9432/)
+
+[![Talk with me on LinkedIn](https://img.shields.io/badge/Talk%20with%20me%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alair-eloi-31abb9432/)
 
 </div>
 
