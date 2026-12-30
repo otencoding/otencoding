@@ -45,23 +45,13 @@ const alair = {
 
 <img src="https://skillicons.dev/icons?i=java,c,python,cs,js&theme=dark" alt="Linguagens" />
 
-<br>
-
 <img src="https://skillicons.dev/icons?i=spring&theme=dark" alt="Spring Boot" />
-
-<br>
 
 <img src="https://skillicons.dev/icons?i=angular,html,css&theme=dark" alt="Front-end" />
 
-<br>
-
 <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" />
 
-<br>
-
 <img src="https://skillicons.dev/icons?i=vscode,idea,supabase,git&theme=dark" alt="Ferramentas" />
-
-</div>
 
 ---
 
